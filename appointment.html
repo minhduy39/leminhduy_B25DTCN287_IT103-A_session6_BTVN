@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng kí lịch khám</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Đăng ký lịch khám</h1>
+        <nav>
+            <a href="index.html">Trang chủ</a>
+            <a href="services.html">Dịch vụ</a>
+            <a href="appointment.html">Đăng ký lịch khám</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <form>
+                <article>
+                    <label for="fullname">Họ và tên</label>
+                    <input type="text" id="fullname" placeholder="Nhập họ tên" />
+                </article>
+                <br>
+
+                <article>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="example@gmail.com" />
+                </article>
+                <br>
+
+                <article>
+                    <label for="phone">Số điện thoại</label>
+                    <input type="tel" id="phone" />
+                </article>
+                <br>
+
+                <article>
+                    <label for="service">Chọn dịch vụ</label>
+                    <select id="service">
+                        <option>Khám răng tổng quát</option>
+                        <option>Lấy cao răng</option>
+                        <option>Tẩy trắng răng</option>
+                        <option>Niềng răng</option>
+                    </select>
+                </article>
+                <br>
+
+                <article>
+                    <label for="date">Ngày khám</label>
+                    <input type="date" id="date" />
+                </article>
+                <br>
+
+                <article>
+                    <label for="note">Ghi chú thêm</label>
+                    <textarea id="note" placeholder="Yêu cầu thêm..."></textarea>
+                </article>
+                <br>
+
+                <input type="submit" value="Gửi đăng ký" />
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nha Khoa Chăm Sóc Nụ Cười Việt</p>
+        <p>Địa chỉ: 123 Đường Nụ Cười - Hotline: 0900 000 000</p>
+    </footer>
+</body>
+</html>
